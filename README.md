@@ -1,5 +1,9 @@
 # BranchLingo
 
+**Interactive demo** · [Compare plural branches in three languages](https://loaff123.github.io/branchlingo/)
+
+**交互演示** · [对比三种语言的复数分支](https://loaff123.github.io/branchlingo/#zh)
+
 BranchLingo creates reproducible exercise inputs for every reachable ICU MessageFormat selector arm within domains you declare. It explains arms those domains cannot reach and verifies every witness with a pinned FormatJS runtime.
 
 It does not judge translation quality, cover every full execution path, or promise a minimum test suite. Domains are independent: if your application correlates two variables, the declared Cartesian product can include combinations your application never produces.
